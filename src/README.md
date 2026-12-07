@@ -18,11 +18,12 @@ O Jogo do Urso foi desenvolvido na Game Engine **PlayCanvas** e roda direto no n
 2. Na sua página de projetos, importe o arquivo `jogo-do-urso.zip` desta pasta.
 3. Abra o projeto no editor. Os scripts em JavaScript ficam na pasta `scripts` do projeto.
 
-### Arquivos desta pasta
+### Arquivo desta pasta
 
 * `jogo-do-urso.zip`: projeto exportado do PlayCanvas (cena, scripts e modelos)
-* `modelos/`: arquivos do Blender (urso, caneca e barril)
 
+## Link do jogo
+https://playcanv.as/p/xIUAU4DE/
 ## Histórico de versões
 
 ### [1.0.0] - 07/12/26
