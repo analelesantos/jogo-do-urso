@@ -2,9 +2,9 @@
 
 `PPC-CC: PUC Poços de Caldas - Ciência da Computação`
 
-`Disciplina: NOME DA DISCIPLINA`
+`Disciplina: Modelagem e Construção de Aplicações 3D
 
-`20XX - Semestre XX`
+`2026 - Semestre 02`
 
 ## Integrante
 
