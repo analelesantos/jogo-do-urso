@@ -25,7 +25,6 @@ No jogo, o jogador controla um urso que precisa coletar as 6 canecas espalhadas 
 -Game Engine: PlayCanvas (engine 3D baseada em navegador, que roda sem instalação)
 -Linguagem dos scripts: JavaScript
 -Modelagem 3D: Blender (urso, canecas e barris)
--Link para jogar: https://launch.playcanvas.com/2682288?debug=true
 
 ## Link do Jogo
 https://playcanv.as/p/xIUAU4DE/
