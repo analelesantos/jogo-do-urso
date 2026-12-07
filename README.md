@@ -1,4 +1,4 @@
-# TÍTULO DO PROJETO
+# Jogo do Urso
 
 `PPC-CC: PUC Poços de Caldas - Ciência da Computação`
 
@@ -6,16 +6,14 @@
 
 `20XX - Semestre XX`
 
-## Integrantes
+## Integrante
 
-- Jeff Bezos (Usuário GitHub - E-mail GitHub)
-- Bill Gates (Usuário GitHub - E-mail GitHub)
-- Larry Ellison (Usuário GitHub - E-mail GitHub)
-- Mark Zuckerberg (Usuário GitHub - E-mail GitHub)
+- Ana Letícia dos Santos(analelesantos- leleceravolo@gmail.com)
+
 
 ## Professor
 
-- Mestre Yoda
+- Will Ricardo dos Santos
 
 <BR/>
 <i>*Os conteúdos a serem entregues são alinhados conforme solicitado pelo(a) professor(a) da disciplina.</i>
